@@ -1,8 +1,8 @@
 {
-    "desktop_version":  "1.59",
-    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.59.exe",
-    "desktop_size":  2190336,
-    "desktop_notes":  "v1.59: Campo de busca rápida e filtros em Entregas \u0026 Delivery, cancelamentos e devoluções no padrão oficial iFood (cód. 501-903) com relato do motivo e Histórico Completo na ficha do Cliente.",
+    "desktop_version":  "1.60",
+    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.60.exe",
+    "desktop_size":  2199552,
+    "desktop_notes":  "v1.60: Cancelamento e devolução padrão iFood agora também no Balcão e Mesas via PDV Rápido (📋 Pedidos Balcão / Cancelar), Visão Geral e Prontos da Cozinha.",
     "apk_version":  "1.3",
     "apk_url":  "https://araujo791.github.io/PedidPro/updates/PedidPro_Cozinha_v1.3.apk",
     "apk_notes":  "v1.3: Alarme sonoro contínuo e chamativo ao receber novo pedido no KDS Mobile.",
