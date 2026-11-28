@@ -104,12 +104,12 @@
     pdv: {
       shortTitle: 'PDV Rápido',
       img: 'img/02-PDV Rapido.png',
-      title: 'PDV Rápido — Balcão & Frente de Caixa',
-      desc: 'Tela objetiva para atendimento no balcão ou retirada: busque por nome, adicione com 1 clique, inclua observações para a cozinha e finalize em segundos.',
+      title: 'PDV Rápido — Autocomplete, Cancelamento & Cupom Térmico',
+      desc: 'Lançamento instantâneo no balcão ou retirada: ao digitar o nome do cliente, o sistema já sugere cadastros e histórico de compras sem prefixos travados no telefone.',
       bullets: [
-        'Pagamento em PIX, Crédito, Débito ou Dinheiro (com cálculo de troco)',
-        'Campo opcional de CPF/CNPJ na nota e emissão NFC-e SEFAZ quando ativada',
-        'Impressão de Cupom Não-Fiscal ou DANFE NFC-e com QR Code'
+        'Autocomplete em tempo real por cliente cadastrado ou histórico de vendas',
+        'PIX, Crédito, Débito ou Dinheiro (com troco) + CPF/CNPJ e NFC-e SEFAZ',
+        'Cupom térmico 58/80mm (24–64 colunas) com logotipo e rodapé configuráveis'
       ]
     },
     mesas: {
@@ -126,44 +126,44 @@
     kds: {
       shortTitle: 'Cozinha KDS',
       img: 'img/04-Cozinha KDS.png',
-      title: 'Cozinha (KDS) — Touch no PC & Tablet Android APK',
-      desc: 'Quadro em tempo real separado em Na Fila, Preparando e Pronto (No Balcão / Caixa). Funciona em modo touch tela cheia no Windows e no aplicativo Android nativo.',
+      title: 'Cozinha (KDS) — Touch no PC & APK Android v1.3',
+      desc: 'Quadro em tempo real separado em Na Fila, Preparando e Pronto. O novo APK v1.3 dispara alarme sonoro contínuo até a equipe aceitar o pedido.',
       bullets: [
-        'Recebe automaticamente pedidos do PDV, Delivery e das Mesas',
-        'Tempo decorrido de preparo + destaque de observações do cliente',
-        'Devolução de pedidos prontos direto ao Caixa / Balcão com alerta sonoro'
+        'Recebe pedidos de Balcão, Delivery e Mesas em tempo real na rede LAN',
+        'Alarme sonoro contínuo na entrada de novos pedidos + destaque de observações',
+        'Devolução de pedidos prontos direto ao Caixa / Balcão com 1 toque'
       ]
     },
     delivery: {
-      shortTitle: 'Delivery',
+      shortTitle: 'Entregas & Delivery',
       img: 'img/05-entregas e delivery.png',
-      title: 'Entregas & Delivery com Busca Automática de CEP',
-      desc: 'Cadastre pedidos de entrega puxando clientes ou digitando o CEP para preencher rua, bairro e cidade automaticamente via ViaCEP.',
+      title: 'Entregas, Balcão & Delivery — Busca Rápida & Padrão iFood',
+      desc: 'Fila unificada de Delivery e compras de Balcão com barra de busca instantânea, acompanhamento desde Na Fila até Entregue e cancelamentos/devoluções no padrão iFood.',
       bullets: [
-        'CEP salvo junto ao endereço do cliente e no comprovante do motoboy',
-        'Gestão de motoboys, taxas padrão e acerto por entregador',
-        'Acompanhamento de etapas: Em Preparo → Em Rota → Entregue'
+        'Pedidos de Balcão e Delivery visíveis antes do preparo para cancelar a tempo no Caixa',
+        'Motivos de cancelamento e devolução padrão iFood (501–903) com estorno integrado',
+        'Autocomplete de clientes, CEP automático via ViaCEP e acerto de motoboys'
       ]
     },
     clientes: {
-      shortTitle: 'Clientes',
+      shortTitle: 'Clientes & Histórico',
       img: 'img/06-clientes.png',
-      title: 'Cadastro Completo de Clientes',
-      desc: 'Base centralizada de clientes com telefone, CPF, endereço preenchido por CEP, observações de preferência e início rápido de Delivery.',
+      title: 'Clientes — Busca em Tempo Real & Histórico Completo',
+      desc: 'Base unificada sem prefixo travado no DDD: acompanhe todo o histórico do cliente, incluindo pedidos concluídos, devoluções e motivos de cancelamento.',
       bullets: [
-        'Busca instantânea por nome, telefone ou endereço',
-        'Preenchimento automático em novos pedidos Delivery sem redigitar',
-        'Integração direta com atualização cadastral no fechamento do pedido'
+        'Busca instantânea por nome, telefone ou endereço em todo o histórico',
+        'Modal de Histórico Completo com detalhamento de itens e cancelamentos iFood',
+        'Preenchimento automático direto no PDV Rápido e no Delivery'
       ]
     },
     cardapio: {
-      shortTitle: 'Cardápio & NCM',
+      shortTitle: 'Cardápio XML & NCM',
       img: 'img/07 cardabio e estoque.png',
-      title: 'Cardápio, Insumos & Busca Automática de NCM',
-      desc: 'Gerencie produtos de venda, estoque unitário, estoque de suprimentos (insumos) e dados fiscais com busca automática de NCM, CEST, CFOP e CSOSN.',
+      title: 'Cardápio XML, Descrição de Pratos & Busca de NCM',
+      desc: 'Gerencie pratos com descrição detalhada, estoque unitário/insumos e importe ou exporte todo o cardápio em XML (Mesclar ou Substituir) com busca automática de NCM.',
       bullets: [
-        'Pesquisa de NCM integrada (base local + Siscomex/BrasilAPI online)',
-        'Botão de preenchimento NCM Fiscal em lote para todo o cardápio',
+        'Importar e Exportar Cardápio em XML para migração e cópias de segurança',
+        'Pesquisa de NCM integrada + preenchimento NCM/CEST/CFOP/CSOSN em lote',
         'Baixa automática dos insumos vinculados à Ficha Técnica de cada prato'
       ]
     },
@@ -179,36 +179,36 @@
       ]
     },
     caixa: {
-      shortTitle: 'Caixa',
+      shortTitle: 'Caixa & Pop-up',
       img: 'img/09-caixa.png',
-      title: 'Caixa & Controle Financeiro do Turno',
-      desc: 'Abertura e fechamento de caixa com fundo de troco, lançamentos de Suprimento (+) e Sangria (−), totais por forma de pagamento e lembrete ao sair.',
+      title: 'Caixa & Financeiro com Inspeção de Pedidos em Pop-up',
+      desc: 'Controle abertura/fechamento de turnos com Suprimento e Sangria. Clique em qualquer venda, entrega ou cancelamento para abrir um pop-up completo do pedido.',
       bullets: [
-        'Separação clara de dinheiro na gaveta, PIX, Crédito e Débito',
-        'Registro de quem abriu, movimentou e fechou cada turno',
-        'Lembrete automático caso tente fechar o app com o caixa aberto'
+        'Pop-up detalhado no Caixa e Financeiro com itens, pagamentos e motivo iFood',
+        'Separação clara de Dinheiro na gaveta, PIX, Crédito e Débito por turno',
+        'Abertura/fechamento coordenado pelo agendador no Horário Oficial de Brasília'
       ]
     },
     relatorios: {
-      shortTitle: 'Relatórios',
+      shortTitle: 'Relatórios A4',
       img: 'img/10-relatorio.png',
-      title: 'Relatórios Gerenciais & Impressão Profissional',
-      desc: 'Visualize e imprima relatórios Diário, Semanal, Mensal ou Anual com logotipo da empresa, resumo de vendas, pagamentos, operadores e estoque opcional.',
+      title: 'Relatórios Gerenciais em A4 & Trava Anti-Térmica',
+      desc: 'Gere relatórios Diário, Semanal, Mensal ou Anual com logotipo da empresa e imprima em impressora A4 dedicada sem risco de cortar na bobina térmica.',
       bullets: [
-        'Impressão paginada formatada com o logo e dados do restaurante',
-        'Quebra por canal (Balcão, Mesa, Delivery), forma de pagamento e operador',
-        'Exportação pronta para conferência gerencial e contábil'
+        'Seleção de impressora A4 independente da impressora térmica de cupons',
+        'Quebra por canal (Balcão, Mesa, Delivery), cancelamentos, pagamentos e operador',
+        'Impressão paginada pronta para conferência gerencial e contábil'
       ]
     },
     opcoes: {
-      shortTitle: 'Marca & Opções',
+      shortTitle: 'Opções, Turnos & iFood',
       img: 'img/11-opçoes.png',
-      title: 'Marca, Rede Local, SEFAZ NFC-e, Auto-Update & Backup',
-      desc: 'Central administrativa completa: personalize logotipo/cores, configure Servidor LAN + Tablets, ative SEFAZ NFC-e quando desejar, gerencie usuários e backups AES-256.',
+      title: 'Turnos (Brasília), Impressoras, API iFood & Segurança DPAPI',
+      desc: 'Central administrativa completa: agendador multi-turnos no Horário Oficial de Brasília, régua térmica 24–64 col., inicialização c/ Windows, aba API iFood e cofre DPAPI.',
       bullets: [
-        'Módulo Fiscal SEFAZ NFC-e (Caminho A) opcional com Certificado A1 DPAPI',
-        'Auto-Manutenção de tabelas fiscais e Auto-Update preservando dados',
-        'Backup criptografado .fspbak (AES-256) e Auditoria com trilha SHA-256'
+        'Agendamento Atendimento + Caixa em múltiplos turnos via Horário Oficial de Brasília',
+        'Aba API Oficial do iFood (OAuth2 + polling 30s), NFC-e A1 e proteção anti-CSRF LAN',
+        'Auto-Update com backup pré-update, cofre Windows DPAPI, .fspbak AES-256 e Auditoria SHA-256'
       ]
     }
   };
