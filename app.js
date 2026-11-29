@@ -207,7 +207,7 @@
       desc: 'Central administrativa completa: agendador multi-turnos no Horário Oficial de Brasília, régua térmica 24–64 col., inicialização c/ Windows, aba API iFood e cofre DPAPI.',
       bullets: [
         'Agendamento Atendimento + Caixa em múltiplos turnos via Horário Oficial de Brasília',
-        'Aba API Oficial do iFood (OAuth2 + polling 30s), NFC-e A1 e proteção anti-CSRF LAN',
+        'Aba API Oficial do iFood (OAuth2 + polling 30s), NFC-e A1 (ZIP c/ XML + PDF DANFE c/ logo) e anti-CSRF LAN',
         'Auto-Update com backup pré-update, cofre Windows DPAPI, .fspbak AES-256 e Auditoria SHA-256'
       ]
     }
