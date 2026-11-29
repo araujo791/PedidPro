@@ -159,11 +159,11 @@
     cardapio: {
       shortTitle: 'Cardápio XML & NCM',
       img: 'img/07 cardabio e estoque.png',
-      title: 'Cardápio XML, Descrição de Pratos & Busca de NCM',
-      desc: 'Gerencie pratos com descrição detalhada, estoque unitário/insumos e importe ou exporte todo o cardápio em XML (Mesclar ou Substituir) com busca automática de NCM.',
+      title: 'Cardápio XML, Classificação por Categoria & Busca do Cardápio no Estoque',
+      desc: 'Gerencie pratos com descrição, classificação/agrupamento por categoria no Cardápio e Estoque, busca inteligente do Cardápio ao adicionar insumos e cabeçalhos fixos em todas as telas.',
       bullets: [
-        'Importar e Exportar Cardápio em XML para migração e cópias de segurança',
-        'Pesquisa de NCM integrada + preenchimento NCM/CEST/CFOP/CSOSN em lote',
+        'Agrupamento por categoria no Cardápio e Estoque + busca do Cardápio ao lançar no Estoque',
+        'Importar e Exportar Cardápio em XML + NCM/CEST/CFOP/CSOSN em lote',
         'Baixa automática dos insumos vinculados à Ficha Técnica de cada prato'
       ]
     },
