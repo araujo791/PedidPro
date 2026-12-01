@@ -1,8 +1,8 @@
 {
-    "desktop_version":  "1.75",
-    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.75.exe",
-    "desktop_size":  2401280,
-    "desktop_notes":  "v1.75: PIX Duplo com QR Code real no PDV (Opção 1: Chave PIX Local BR Code c/ valor + Copia e Cola; Opção 2: PIX Dinâmico Mercado Pago/Asaas com baixa automática a cada 3s) configurável em Marca & Opções → PIX & QR Code.",
+    "desktop_version":  "1.76",
+    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.76.exe",
+    "desktop_size":  2404352,
+    "desktop_notes":  "v1.76: Manual interno do sistema atualizado com guia completo do PIX Duplo (Chave Local BR Code + API Mercado Pago/Asaas), atalho Novo Pedido (PDV), troco inteligente, máscaras e instalação limpa.",
     "apk_version":  "1.3",
     "apk_url":  "https://araujo791.github.io/PedidPro/updates/PedidPro_Cozinha_v1.3.apk",
     "apk_notes":  "v1.3: Alarme sonoro contínuo e chamativo ao receber novo pedido no KDS Mobile.",
