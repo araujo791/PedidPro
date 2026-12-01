@@ -1,8 +1,8 @@
 {
-    "desktop_version":  "1.73",
-    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.73.exe",
-    "desktop_size":  2364416,
-    "desktop_notes":  "v1.73: Todos os avisos, erros e confirmações do sistema (atendimento fechado, impressoras, XML, agendamentos, backups, instalador e desinstalador) agora exibem modais modernos do próprio aplicativo, sem caixas padrão do Windows.",
+    "desktop_version":  "1.74",
+    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.74.exe",
+    "desktop_size":  2365440,
+    "desktop_notes":  "v1.74: No pagamento em Dinheiro, o valor padrão da compra é substituído automaticamente ao começar a digitar e retorna ao apagar tudo.",
     "apk_version":  "1.3",
     "apk_url":  "https://araujo791.github.io/PedidPro/updates/PedidPro_Cozinha_v1.3.apk",
     "apk_notes":  "v1.3: Alarme sonoro contínuo e chamativo ao receber novo pedido no KDS Mobile.",
