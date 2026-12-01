@@ -1,8 +1,8 @@
 {
-    "desktop_version":  "1.83",
-    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.83.exe",
-    "desktop_size":  2485248,
-    "desktop_notes":  "v1.83: Correcao na geracao de PIX Dinamico no Mercado Pago e Asaas (e-mail de pagador valido, arredondamento exato de centavos e detalhamento completo de mensagens de erro/causa da API).",
+    "desktop_version":  "1.84",
+    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.84.exe",
+    "desktop_size":  2485760,
+    "desktop_notes":  "v1.84: Ajuste visual no recebimento PIX exibindo o nome do estabelecimento no cabecalho do QR Code, separando valor e modalidade com quebra automatica sem cortes nem encavalamento.",
     "apk_version":  "1.3",
     "apk_url":  "https://araujo791.github.io/PedidPro/updates/PedidPro_Cozinha_v1.3.apk",
     "apk_notes":  "v1.3: Alarme sonoro contínuo e chamativo ao receber novo pedido no KDS Mobile.",
