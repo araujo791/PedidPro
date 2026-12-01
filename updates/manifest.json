@@ -1,8 +1,8 @@
 {
-    "desktop_version":  "1.79",
-    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.79.exe",
-    "desktop_size":  2457088,
-    "desktop_notes":  "v1.79: Auditoria completa e correcao da baixa automatica de estoque (Cardapio, Suprimentos 1:1 e Ficha Tecnica), calculos de CMV/subtotal/iFood/caixa reconciliados e novos campos de % de Lucro Geral e por Categoria (Markup e Margem).",
+    "desktop_version":  "1.80",
+    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.80.exe",
+    "desktop_size":  2468864,
+    "desktop_notes":  "v1.80: Cupom visual, impressora termica e DANFE/NFC-e em Dinheiro exibindo Produtos, Valor Pago e Troco (com bloqueio se menor que o total), correcao critica do ParseMoney/ParseDouble para ponto ou virgula, ComboBox editavel reforcado (Light/Dark) e sincronizacao imediata de desconto/taxa no PDV.",
     "apk_version":  "1.3",
     "apk_url":  "https://araujo791.github.io/PedidPro/updates/PedidPro_Cozinha_v1.3.apk",
     "apk_notes":  "v1.3: Alarme sonoro contínuo e chamativo ao receber novo pedido no KDS Mobile.",
