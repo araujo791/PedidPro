@@ -1,8 +1,8 @@
 {
-    "desktop_version":  "1.92",
-    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.92.exe",
-    "desktop_size":  2590208,
-    "desktop_notes":  "v1.92: API Fiscal Terceirizada opcional (ativar/desativar) com eNotas, WebmaniaBR, Nuvem Fiscal, eNotas Gateway / TecnoSpeed PlugNotas SaaS e Asaas (NFS-e), protegida com DPAPI.",
+    "desktop_version":  "1.93",
+    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.93.exe",
+    "desktop_size":  2590720,
+    "desktop_notes":  "v1.93: Correção na troca ao vivo entre provedores na API Fiscal Terceirizada (eNotas, WebmaniaBR, Nuvem Fiscal, eNotas Gateway / TecnoSpeed PlugNotas e Asaas Fiscal) sem erro de elemento lógico WPF.",
     "desktop_update_level":  "normal",
     "desktop_fiscal_notice":  "",
     "apk_version":  "1.3",
