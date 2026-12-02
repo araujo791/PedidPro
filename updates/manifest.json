@@ -1,8 +1,8 @@
 {
-    "desktop_version":  "1.88",
-    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.88.exe",
+    "desktop_version":  "1.89",
+    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.89.exe",
     "desktop_size":  2515968,
-    "desktop_notes":  "v1.88: Central de Atualizacoes e aba PIX & QR Code agora exibem download direto dos APKs de Cozinha (KDS) e Totem PIX (v1.1).",
+    "desktop_notes":  "v1.89: Correcao visual na Central de Atualizacoes exibindo os downloads do APK Cozinha (v1.3) e APK Totem PIX (v1.1) lado a lado (e na aba PIX & QR Code).",
     "desktop_update_level":  "normal",
     "desktop_fiscal_notice":  "",
     "apk_version":  "1.3",
