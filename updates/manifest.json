@@ -1,8 +1,8 @@
 {
-    "desktop_version":  "1.85",
-    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.85.exe",
-    "desktop_size":  2498048,
-    "desktop_notes":  "v1.85: Opcao 3 de Auto-Update Inteligente na abertura (com suporte a alertas de atualizacao fiscal/SEFAZ e instalacao em 1 clique), busca automatica online da aliquota interna de ICMS dos 27 estados via fiscal_tables.json, ajuste opcional por loja/produto para Regime Normal, suporte a ICMS40 (Isento) e compatibilidade com Certificado Digital A1 CNG/CSP.",
+    "desktop_version":  "1.86",
+    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.86.exe",
+    "desktop_size":  2499072,
+    "desktop_notes":  "v1.86: Layout 100% responsivo para monitores de baixa resolucao, AnyDesk e escalas DPI (640x480+): corrige quebra vertical de titulos e corte lateral em Delivery, Caixa, Cardapio, Mesas, PDV, Custos, Relatorios, Fiscal e Backup.",
     "desktop_update_level":  "normal",
     "desktop_fiscal_notice":  "",
     "apk_version":  "1.3",
