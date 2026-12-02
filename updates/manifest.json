@@ -1,16 +1,16 @@
 {
-    "desktop_version":  "1.89",
-    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.89.exe",
-    "desktop_size":  2515968,
-    "desktop_notes":  "v1.89: Correcao visual na Central de Atualizacoes exibindo os downloads do APK Cozinha (v1.3) e APK Totem PIX (v1.1) lado a lado (e na aba PIX & QR Code).",
+    "desktop_version":  "1.90",
+    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.90.exe",
+    "desktop_size":  2516480,
+    "desktop_notes":  "v1.90: Vincula automaticamente os downloads ao PedidPro Totem PIX v1.2 (Auto-Update e aba PIX & QR Code).",
     "desktop_update_level":  "normal",
     "desktop_fiscal_notice":  "",
     "apk_version":  "1.3",
     "apk_url":  "https://araujo791.github.io/PedidPro/updates/PedidPro_Cozinha_v1.3.apk",
     "apk_notes":  "v1.3: Alarme sonoro contínuo e chamativo ao receber novo pedido no KDS Mobile.",
-    "totem_apk_version":  "1.1",
-    "totem_apk_url":  "https://araujo791.github.io/PedidPro/updates/PedidPro_Totem_v1.1.apk",
-    "totem_apk_notes":  "v1.1: Totem PIX ainda mais limpo (sem badge de provedor no QR Code), exibindo logo, resumo da compra, QR Code e slide promocional.",
+    "totem_apk_version":  "1.2",
+    "totem_apk_url":  "https://araujo791.github.io/PedidPro/updates/PedidPro_Totem_v1.2.apk",
+    "totem_apk_notes":  "v1.2: Slide limpo sem sobreposicao da imagem anterior, logo centralizado com slogan e linha verde piscando lentamente, opcoes no toque do logo (sem engrenagem) e layout 100% autoajustavel.",
     "fiscal_version":  "2026.12.1",
     "fiscal_url":  "https://araujo791.github.io/PedidPro/updates/fiscal_tables.json"
 }
