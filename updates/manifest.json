@@ -1,8 +1,8 @@
 {
-    "desktop_version":  "1.91",
-    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.91.exe",
-    "desktop_size":  2516480,
-    "desktop_notes":  "v1.91: Vincula downloads ao Totem PIX v1.3 (logo centralizado com nome do estabelecimento, slogan e linha verde piscando).",
+    "desktop_version":  "1.92",
+    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.92.exe",
+    "desktop_size":  2590208,
+    "desktop_notes":  "v1.92: API Fiscal Terceirizada opcional (ativar/desativar) com eNotas, WebmaniaBR, Nuvem Fiscal, eNotas Gateway / TecnoSpeed PlugNotas SaaS e Asaas (NFS-e), protegida com DPAPI.",
     "desktop_update_level":  "normal",
     "desktop_fiscal_notice":  "",
     "apk_version":  "1.3",
