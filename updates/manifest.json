@@ -1,11 +1,13 @@
 {
-    "desktop_version":  "1.84",
-    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.84.exe",
-    "desktop_size":  2485760,
-    "desktop_notes":  "v1.84: Ajuste visual no recebimento PIX exibindo o nome do estabelecimento no cabecalho do QR Code, separando valor e modalidade com quebra automatica sem cortes nem encavalamento.",
+    "desktop_version":  "1.85",
+    "desktop_url":  "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.85.exe",
+    "desktop_size":  2498048,
+    "desktop_notes":  "v1.85: Opcao 3 de Auto-Update Inteligente na abertura (com suporte a alertas de atualizacao fiscal/SEFAZ e instalacao em 1 clique), busca automatica online da aliquota interna de ICMS dos 27 estados via fiscal_tables.json, ajuste opcional por loja/produto para Regime Normal, suporte a ICMS40 (Isento) e compatibilidade com Certificado Digital A1 CNG/CSP.",
+    "desktop_update_level":  "normal",
+    "desktop_fiscal_notice":  "",
     "apk_version":  "1.3",
     "apk_url":  "https://araujo791.github.io/PedidPro/updates/PedidPro_Cozinha_v1.3.apk",
     "apk_notes":  "v1.3: Alarme sonoro contínuo e chamativo ao receber novo pedido no KDS Mobile.",
-    "fiscal_version":  "2026.11.1",
+    "fiscal_version":  "2026.12.1",
     "fiscal_url":  "https://araujo791.github.io/PedidPro/updates/fiscal_tables.json"
 }
