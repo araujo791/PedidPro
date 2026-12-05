@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Licenças · Wirebyinfo | PedidPro</title>
+  <link rel="icon" href="../assets/logo.png">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="license.css">
+  <script defer src="license.js"></script>
+</head>
+<body>
+  <header><div class="frame mast">
+    <a class="brand" href="../"><img class="brand-logo" src="../assets/logo.png" alt=""><span class="brand-text"><strong class="brand-name">Pedid<span>Pro</span></strong><span class="brand-sub">Wirebyinfo</span></span></a>
+    <a href="../">Voltar ao site</a>
+  </div></header>
+  <main class="frame">
+    <h1>Licenças</h1>
+    <p class="intro">Prévia pública do painel. Use dados fictícios para simular o cadastro. A emissão de seriais dependerá da integração com o serviço de ativação.</p>
+    <div class="columns">
+      <form id="draft" autocomplete="off">
+        <h2>Simular licença</h2>
+        <label for="shop">Estabelecimento</label>
+        <input id="shop" required maxlength="100" placeholder="Nome da loja">
+        <label for="plan">Plano</label>
+        <select id="plan"><option>Mensal</option><option>Definitivo</option></select>
+        <div id="billing"><label for="until">Pago até</label><input id="until" type="date" required></div>
+        <button type="submit" class="btn btn-primary" id="review" disabled>Revisar dados</button>
+        <noscript>Ative o JavaScript para simular o cadastro.</noscript>
+      </form>
+      <section aria-labelledby="summary-title">
+        <h2 id="summary-title">Resumo da licença</h2>
+        <div id="result" role="status" aria-live="polite">Preencha os campos e clique em Revisar dados.</div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
