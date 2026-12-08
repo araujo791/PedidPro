@@ -104,10 +104,10 @@
     pdv: {
       shortTitle: 'PDV Rápido',
       img: 'img/02-PDV Rapido.png',
-      title: 'PDV Rápido — Autocomplete, Cancelamento & Cupom Térmico',
-      desc: 'Lançamento instantâneo no balcão ou retirada: ao digitar o nome do cliente, o sistema já sugere cadastros e histórico de compras sem prefixos travados no telefone.',
+      title: 'PDV Rápido — Atalhos F1–F9, Contas do Salão & Cupom Térmico',
+      desc: 'Lançamento instantâneo no balcão ou retirada com atalhos de teclado (F1–F9), banner em tempo real de mesas que pediram a conta no salão e autocomplete inteligente de clientes.',
       bullets: [
-        'Autocomplete em tempo real por cliente cadastrado ou histórico de vendas',
+        'Banner ao vivo de Contas Solicitadas no Salão (Mesa + Pedido # + Cobrar em 1 clique)',
         'PIX, Crédito, Débito ou Dinheiro (com troco) + CPF/CNPJ e NFC-e SEFAZ',
         'Cupom térmico 58/80mm (24–64 colunas) com logotipo e rodapé configuráveis'
       ]
@@ -115,23 +115,23 @@
     mesas: {
       shortTitle: 'Mesas & Salão',
       img: 'img/03-Mesa e Chamadas.png',
-      title: 'Mesas & Comandas do Salão',
-      desc: 'Mapa visual do salão com cores por status (Livre, Ocupada e Conta Pedida), divisão de conta por pessoa e integração direta com a cozinha.',
+      title: 'Mesas, Comandas & Novo APK Tablet Salão v1.1',
+      desc: 'Mapa visual do salão integrado em tempo real com o novo aplicativo Android PedidPro Salão v1.1 responsivo para tablets de garçons, com nº de pedido vinculado e alerta imediato ao pedir a conta.',
       bullets: [
-        'Configure de 1 a 100 mesas conforme o tamanho do seu salão',
-        'Envio incremental à cozinha (envia apenas novos itens lançados)',
-        'Alerta imediato quando a cozinha devolve o prato pronto para entrega na mesa'
+        'Novo APK PedidPro Salão v1.1 responsivo (7" a 12"+, cardápio e comanda lado a lado)',
+        'Envio incremental à cozinha + troca de mesa + divisão de conta por pessoa',
+        'Pedir Conta gera pedido numerado e alerta instantâneo no Caixa com botão Cobrar Agora'
       ]
     },
     kds: {
       shortTitle: 'Cozinha KDS',
       img: 'img/04-Cozinha KDS.png',
-      title: 'Cozinha (KDS) — Touch no PC & APK Android v1.3',
-      desc: 'Quadro em tempo real separado em Na Fila, Preparando e Pronto. O novo APK v1.3 dispara alarme sonoro contínuo até a equipe aceitar o pedido.',
+      title: 'Cozinha (KDS) — Touch no PC (F11) & APK Android v1.4',
+      desc: 'Quadro em tempo real separado em Na Fila, Preparando e Pronto. O APK v1.4 traz sincronização otimizada por versão, rolagem preservada e alarme sonoro contínuo.',
       bullets: [
-        'Recebe pedidos de Balcão, Delivery e Mesas em tempo real na rede LAN',
+        'Recebe pedidos de Balcão, Delivery e Mesas (inclusive do Tablet Salão) na rede LAN',
         'Alarme sonoro contínuo na entrada de novos pedidos + destaque de observações',
-        'Devolução de pedidos prontos direto ao Caixa / Balcão com 1 toque'
+        'Devolução de pedidos prontos direto ao Caixa e ao Tablet do garçom em 1 toque'
       ]
     },
     delivery: {
@@ -179,14 +179,14 @@
       ]
     },
     caixa: {
-      shortTitle: 'Caixa & Pop-up',
+      shortTitle: 'Caixa & Contas',
       img: 'img/09-caixa.png',
-      title: 'Caixa & Financeiro com Inspeção de Pedidos em Pop-up',
-      desc: 'Controle abertura/fechamento de turnos com Suprimento e Sangria. Clique em qualquer venda, entrega ou cancelamento para abrir um pop-up completo do pedido.',
+      title: 'Caixa & Financeiro — Contas do Salão, Devoluções ↩ & Pop-up',
+      desc: 'Receba alertas instantâneos de contas solicitadas no salão com nº da mesa, nº do pedido e botão Cobrar Agora em 1 clique, além de marcador visual vermelho (↩) em vendas devolvidas/canceladas.',
       bullets: [
-        'Pop-up detalhado no Caixa e Financeiro com itens, pagamentos e motivo iFood',
-        'Separação clara de Dinheiro na gaveta, PIX, Crédito e Débito por turno',
-        'Abertura/fechamento coordenado pelo agendador no Horário Oficial de Brasília'
+        'Painel destacado de Contas Aguardando Cobrança (Mesa + Pedido # + Cliente + Itens + Cobrar Agora)',
+        'Seta vermelha ↩ na venda devolvida/cancelada + pop-up detalhado de qualquer pedido',
+        'Separação precisa de Gaveta Dinheiro, PIX, Cartões e Vale/Outros por turno (inclusive virando meia-noite)'
       ]
     },
     relatorios: {
@@ -201,14 +201,14 @@
       ]
     },
     opcoes: {
-      shortTitle: 'Opções, Turnos & iFood',
+      shortTitle: 'Opções, Turnos & IA',
       img: 'img/11-opçoes.png',
-      title: 'Turnos (Brasília), Impressoras, API iFood & Segurança DPAPI',
-      desc: 'Central administrativa completa: agendador multi-turnos no Horário Oficial de Brasília, régua térmica 24–64 col., inicialização c/ Windows, aba API iFood e cofre DPAPI.',
+      title: 'Turnos por Dia da Semana, Assistente Direto, iFood & Segurança',
+      desc: 'Central administrativa completa: agendador multi-turnos com horários e dias da semana (Brasília), Assistente inteligente executando operações direto no sistema (com leitura de imagens), API iFood e cofre AES-256 + DPAPI.',
       bullets: [
-        'Agendamento Atendimento + Caixa em múltiplos turnos via Horário Oficial de Brasília',
-        'Aba API Oficial do iFood (OAuth2 + polling 30s), NFC-e A1 (ZIP c/ XML + PDF DANFE c/ logo) e anti-CSRF LAN',
-        'Auto-Update com backup pré-update, cofre Windows DPAPI, .fspbak AES-256 e Auditoria SHA-256'
+        'Agendamento Atendimento + Caixa por horários e dias da semana no Horário Oficial de Brasília',
+        'Assistente com visão completa do sistema, execução direta de ações e prévia de imagem no chat',
+        'Auto-Update blindado, API iFood, NFC-e A1/APIs fiscais, backup .fspbak validado e Auditoria SHA-256'
       ]
     }
   };
