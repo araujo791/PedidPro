@@ -1,17 +1,17 @@
 {
-  "desktop_version": "1.129",
-  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.129.exe",
-  "desktop_size": 3683840,
-  "desktop_notes": "Pedidos identificam os itens vendidos em promoção e os descontos aplicados. O painel detalha a receita dos últimos sete dias por meio de pagamento.",
+  "desktop_version": "1.135",
+  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.135.exe",
+  "desktop_size": 3910144,
+  "desktop_notes": "v1.135: Auditoria completa de fórmulas, concorrência de pico, atalhos F1-F9/F11/Esc, dias da semana no agendamento de turnos, marcador visual vermelho de devolução/cancelamento nas vendas, prévia de imagem no chat e execução direta pelo Assistente.",
   "desktop_update_level": "normal",
   "desktop_fiscal_notice": "",
-  "apk_version": "1.3",
-  "apk_url": "https://araujo791.github.io/PedidPro/updates/PedidPro_Cozinha_v1.3.apk",
-  "apk_notes": "v1.3: Alarme sonoro contínuo e chamativo ao receber novo pedido no KDS Mobile.",
+  "apk_version": "1.4",
+  "apk_url": "https://araujo791.github.io/PedidPro/updates/PedidPro_Cozinha_v1.4.apk",
+  "apk_notes": "v1.4: Sincronização otimizada por versão de dados, preservação da rolagem das colunas, pool fixo de rede e alarme sonoro contínuo mais estável.",
   "totem_apk_version": "1.3",
   "totem_apk_url": "https://araujo791.github.io/PedidPro/updates/PedidPro_Totem_v1.3.apk",
-  "totem_apk_notes": "v1.3: Logotipo centralizado com nome do estabelecimento em destaque acima do slogan, linha verde piscando lentamente, slide sem sobreposicao, opcoes no logo e layout autoajustavel.",
+  "totem_apk_notes": "v1.3: Logotipo centralizado com nome do estabelecimento em destaque acima do slogan, linha verde piscando lentamente, slide sem sobreposição, opções no logo, layout autoajustável e melhorias de estabilidade.",
   "fiscal_version": "2026.12.1",
   "fiscal_url": "https://araujo791.github.io/PedidPro/updates/fiscal_tables.json",
-  "desktop_sha256": "73ee8881ac5437a000f886fcb865e758d0bc42ec74aed6a587191cfd250be57f"
+  "desktop_sha256": "aaeae8867d360cbee90d53e8bec9263121f8051a5959871be1ac8c1f97a2f9eb"
 }
