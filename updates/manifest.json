@@ -1,8 +1,8 @@
 {
-  "desktop_version": "1.136",
-  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.136.exe",
-  "desktop_size": 3920384,
-  "desktop_notes": "v1.136: Alerta em tempo real no Caixa e PDV quando uma mesa pede a conta no salão (som, toast, badge superior/menu com nº da mesa, nº do pedido, cliente, itens, total e botão Cobrar Agora em 1 clique).",
+  "desktop_version": "1.137",
+  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.137.exe",
+  "desktop_size": 3934720,
+  "desktop_notes": "v1.137: Card do APK do Salão (PDV Tablet) na Central de Atualizações; retenção automática de backups e snapshots por 30 dias (excluindo os mais antigos a cada novo backup ou atualização); validação de senha real do usuário Administrador ativo (sem ficar preso no 1234) e Reset Total de Fábrica (Zerar Tudo) limpando 100% das opções, tabelas, arquivos fiscais e usuários.",
   "desktop_update_level": "normal",
   "desktop_fiscal_notice": "",
   "apk_version": "1.4",
@@ -16,5 +16,5 @@
   "salao_apk_notes": "v1.1: PDV Tablet para Salão responsivo com nº do pedido vinculado à mesa, envio de conta ao Caixa com confirmação de mesa/pedido/valor e cobrança integrada.",
   "fiscal_version": "2026.12.1",
   "fiscal_url": "https://araujo791.github.io/PedidPro/updates/fiscal_tables.json",
-  "desktop_sha256": "eb3c88f92533fd80b81eef8b3cba882bd91f1a1b91e6abef7fd8104840378820"
+  "desktop_sha256": "ba50860ff6a221846fc5f66a9ad6f1660ac0f9b9b7c87a8940840262e64f9cf4"
 }
