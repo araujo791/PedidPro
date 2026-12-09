@@ -1,8 +1,8 @@
 {
-  "desktop_version": "1.138",
-  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.138.exe",
-  "desktop_size": 3938304,
-  "desktop_notes": "v1.138: Corrigido bug em Marca & Opções onde o Nome da Empresa voltava ao padrão ao salvar ou alterar tema/cor/logo/rede/horários; adicionado aviso sonoro automático distinto ao abrir e ao fechar o caixa pelo agendamento.",
+  "desktop_version": "1.139",
+  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.139.exe",
+  "desktop_size": 3996672,
+  "desktop_notes": "v1.139: Blindagem completa de fórmulas e arquitetura com módulo centralizado BusinessMath (aritmética decimal exata em vendas, CMV, conversão g/kg e ml/L, divisão exata de conta por centavos, troco e rateio NFC-e), correção do QR Code NFC-e ISO/IEC 18004, correção de parser de custo unitário (sem erro de 1000x), isolamento do caixa físico vs Suprimento PIX, proteção do último admin, preservação de banco em backups somente-configuração, proteção de tela/rascunhos em todas as configurações e mais de 116 testes automatizados.",
   "desktop_update_level": "normal",
   "desktop_fiscal_notice": "",
   "apk_version": "1.4",
@@ -16,5 +16,5 @@
   "salao_apk_notes": "v1.1: PDV Tablet para Salão responsivo com nº do pedido vinculado à mesa, envio de conta ao Caixa com confirmação de mesa/pedido/valor e cobrança integrada.",
   "fiscal_version": "2026.12.1",
   "fiscal_url": "https://araujo791.github.io/PedidPro/updates/fiscal_tables.json",
-  "desktop_sha256": "ee7444cb3eedc4c8439edc41ee390cb4e2f121b1fe61b0bce0977b4e08740cdf"
+  "desktop_sha256": "79bcdaea63c350256551ecc810d4914fc698bf886aeef566b96178948d837753"
 }
