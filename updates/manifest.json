@@ -1,8 +1,8 @@
 {
-  "desktop_version": "1.137",
-  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.137.exe",
-  "desktop_size": 3934720,
-  "desktop_notes": "v1.137: Card do APK do Salão (PDV Tablet) na Central de Atualizações; retenção automática de backups e snapshots por 30 dias (excluindo os mais antigos a cada novo backup ou atualização); validação de senha real do usuário Administrador ativo (sem ficar preso no 1234) e Reset Total de Fábrica (Zerar Tudo) limpando 100% das opções, tabelas, arquivos fiscais e usuários.",
+  "desktop_version": "1.138",
+  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.138.exe",
+  "desktop_size": 3938304,
+  "desktop_notes": "v1.138: Corrigido bug em Marca & Opções onde o Nome da Empresa voltava ao padrão ao salvar ou alterar tema/cor/logo/rede/horários; adicionado aviso sonoro automático distinto ao abrir e ao fechar o caixa pelo agendamento.",
   "desktop_update_level": "normal",
   "desktop_fiscal_notice": "",
   "apk_version": "1.4",
@@ -16,5 +16,5 @@
   "salao_apk_notes": "v1.1: PDV Tablet para Salão responsivo com nº do pedido vinculado à mesa, envio de conta ao Caixa com confirmação de mesa/pedido/valor e cobrança integrada.",
   "fiscal_version": "2026.12.1",
   "fiscal_url": "https://araujo791.github.io/PedidPro/updates/fiscal_tables.json",
-  "desktop_sha256": "ba50860ff6a221846fc5f66a9ad6f1660ac0f9b9b7c87a8940840262e64f9cf4"
+  "desktop_sha256": "ee7444cb3eedc4c8439edc41ee390cb4e2f121b1fe61b0bce0977b4e08740cdf"
 }
