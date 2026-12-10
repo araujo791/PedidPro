@@ -1,8 +1,8 @@
 {
-  "desktop_version": "1.139",
-  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.139.exe",
-  "desktop_size": 3996672,
-  "desktop_notes": "v1.139: Blindagem completa de fórmulas e arquitetura com módulo centralizado BusinessMath (aritmética decimal exata em vendas, CMV, conversão g/kg e ml/L, divisão exata de conta por centavos, troco e rateio NFC-e), correção do QR Code NFC-e ISO/IEC 18004, correção de parser de custo unitário (sem erro de 1000x), isolamento do caixa físico vs Suprimento PIX, proteção do último admin, preservação de banco em backups somente-configuração, proteção de tela/rascunhos em todas as configurações e mais de 116 testes automatizados.",
+  "desktop_version": "1.140",
+  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.140.exe",
+  "desktop_size": 4085248,
+  "desktop_notes": "v1.140: Arquitetura de dados preparada para crescimento em alta escala: motor de migrations versionadas (schema_migrations + PRAGMA user_version v1/v2) compatível com bancos existentes, 10 novos índices compostos/covering, cache SQLite de 16 MB em RAM, debounce adaptativo do cofre por tamanho da base, Livro-Razão imutável append-only de Estoque e Caixa (stock_ledger e cash_ledger blindados com triggers contra UPDATE/DELETE), reconciliação automática turno/gaveta e novo painel visual Livro-Razão & Saúde do Banco.",
   "desktop_update_level": "normal",
   "desktop_fiscal_notice": "",
   "apk_version": "1.4",
@@ -16,5 +16,5 @@
   "salao_apk_notes": "v1.1: PDV Tablet para Salão responsivo com nº do pedido vinculado à mesa, envio de conta ao Caixa com confirmação de mesa/pedido/valor e cobrança integrada.",
   "fiscal_version": "2026.12.1",
   "fiscal_url": "https://araujo791.github.io/PedidPro/updates/fiscal_tables.json",
-  "desktop_sha256": "79bcdaea63c350256551ecc810d4914fc698bf886aeef566b96178948d837753"
+  "desktop_sha256": "375bad5bbd5bbafe70a1c749130202bc9b321d3818b2c38374324fc3c5dd8fb7"
 }
