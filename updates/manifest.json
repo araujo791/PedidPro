@@ -1,8 +1,8 @@
 {
-  "desktop_version": "1.140",
-  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.140.exe",
-  "desktop_size": 4085248,
-  "desktop_notes": "v1.140: Arquitetura de dados preparada para crescimento em alta escala: motor de migrations versionadas (schema_migrations + PRAGMA user_version v1/v2) compatível com bancos existentes, 10 novos índices compostos/covering, cache SQLite de 16 MB em RAM, debounce adaptativo do cofre por tamanho da base, Livro-Razão imutável append-only de Estoque e Caixa (stock_ledger e cash_ledger blindados com triggers contra UPDATE/DELETE), reconciliação automática turno/gaveta e novo painel visual Livro-Razão & Saúde do Banco.",
+  "desktop_version": "1.141",
+  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.141.exe",
+  "desktop_size": 4122624,
+  "desktop_notes": "v1.141: Reforma Tributária IBS/CBS híbrida (LC 214/2025 + NT 2025.002-RTC): controle de 3 modos na aba Fiscal (Automático pelo Regime e Vigência, Desativado ou Ativado para Simples Híbrido/Homologação), classificação automática por produto (Alimentação Preparada −40% CST 200/cClassTrib 200047, Revenda Industrializada e Bebida Alcoólica CST 000/000001, Isento CST 410), geração XML completa (<IBSCBS>/<gRed>/<IBSCBSTot>/<vNFTot> com exceção W60-10 de 2026), Migration v3 no SQLite, tabela fiscal_tables.json v2026.12.2 e suíte oficial de testes automatizados (tests/test.ps1).",
   "desktop_update_level": "normal",
   "desktop_fiscal_notice": "",
   "apk_version": "1.4",
@@ -14,7 +14,7 @@
   "salao_apk_version": "1.1",
   "salao_apk_url": "https://araujo791.github.io/PedidPro/updates/PedidPro_Salao_v1.1.apk",
   "salao_apk_notes": "v1.1: PDV Tablet para Salão responsivo com nº do pedido vinculado à mesa, envio de conta ao Caixa com confirmação de mesa/pedido/valor e cobrança integrada.",
-  "fiscal_version": "2026.12.1",
+  "fiscal_version": "2026.12.2",
   "fiscal_url": "https://araujo791.github.io/PedidPro/updates/fiscal_tables.json",
-  "desktop_sha256": "375bad5bbd5bbafe70a1c749130202bc9b321d3818b2c38374324fc3c5dd8fb7"
+  "desktop_sha256": "a437d8c70557ecd62b8410116cd4287429ee2194ffd42afb37303e1527d38972"
 }
