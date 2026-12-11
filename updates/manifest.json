@@ -1,8 +1,8 @@
 {
-  "desktop_version": "1.142",
-  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.142.exe",
+  "desktop_version": "1.143",
+  "desktop_url": "https://araujo791.github.io/PedidPro/updates/Setup_PedidPro_Gestao_v1.143.exe",
   "desktop_size": 4122624,
-  "desktop_notes": "v1.142: Correção visual em todas as pílulas/badges do sistema (agendamento ATIVO/DESATIVADO, validade do Certificado Digital A1 e modais de Aviso do Sistema — substituindo CornerRadius(999) elíptico no WPF por pílulas arredondadas padronizadas CornerRadius(12)), mantendo todo o pacote IBS/CBS híbrido (NT 2025.002-RTC), Livro-Razão imutável e migrations v3.",
+  "desktop_notes": "v1.143: Quality Gate obrigatório integrado ao build com 10 suítes automatizadas (400+ validações cobrindo fórmulas, estresse com 2.000 pedidos simultâneos, API LAN do Salão, Assistente IA, IBS/CBS NT 2025.002-RTC, Livro-Razão imutável, 18 telas WPF em Dark/Light, segurança SHA-256/LAN e guarda visual anti-regressão), além de proteção extra contra nulidade na sincronização de alertas de conta.",
   "desktop_update_level": "normal",
   "desktop_fiscal_notice": "",
   "apk_version": "1.4",
@@ -16,5 +16,5 @@
   "salao_apk_notes": "v1.1: PDV Tablet para Salão responsivo com nº do pedido vinculado à mesa, envio de conta ao Caixa com confirmação de mesa/pedido/valor e cobrança integrada.",
   "fiscal_version": "2026.12.2",
   "fiscal_url": "https://araujo791.github.io/PedidPro/updates/fiscal_tables.json",
-  "desktop_sha256": "c92b789693f901eac12086b3e2fd0be034e491e8ab75b0435241cd6cd102ddd2"
+  "desktop_sha256": "88adc8379b264e27078049bd86fee69f67d5da5df78d777e1ab8936ef396a81d"
 }
